@@ -60,3 +60,23 @@
 .enlaces a:hover {
     background-color: #162c6b;
 }
+
+@media(max-width: 600px){
+    .tarjeta{
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+    }
+    .tarjeta img {
+        max-height: 200px;
+        width: 90%;
+        object-fit: cover;
+        border-radius: 12px;
+        margin-bottom: 10px;
+    }
+    .texto-tarjeta {
+        width: 90%;
+        text-align: justify;
+        padding-left: 0;
+    }
+}
