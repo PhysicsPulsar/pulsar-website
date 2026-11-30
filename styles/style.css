@@ -134,42 +134,36 @@ nav a{
 
 @media(max-width: 600px){
     header{
-        min-height: 40vh;
+        height: 28vh;
     }
-    nav .icon {
+    .logo{
+        width:70px;
+    }
+    .title-text h1{
+        font-size: xx-large;
+    }
+    .title-text p{
+        font-size: large;
+    }
+    .header-top{
+        width: 90%;
+    }
+    .header-bottom{
+        width: 90%;
+        flex-direction: column;
+    }
+    .sidebar{
         display: none;
+    }
+    .social-icons{
+        justify-content: left;
+    }
+    .social-item{
         width: 30px;
-        margin: 10px;
-        cursor: pointer;
-        color: #fff;
+        margin: 0px 5px;
     }
-    nav img{
-        width: 60px;
-    }
-    .text-box{
-        top: 70%;
-    }
-    .text-box h1{
-        font-size: 30px;
-    }
-    .nav-links ul{
-        margin-top: 10px;
-    }
-    .nav-links ul li{
-        padding: 10px 8px;
-    }
-    .nav-links ul li a{
-        font-size: 16px;
-    }
-    .ani{
-        bottom: 2%;
-        padding: 0 0 0 0;
-    }
-    .ani p{
-        font-size: 12px;
-        padding: 0 0 0 0;
-        margin-left: 2%;
-        color: #727272;
+    .page-links ul li{
+        padding: 3px;
     }
 }
 
@@ -222,10 +216,9 @@ section h1{
     border-radius: 15px;
 }
 
-@media(max-width: 850px){
-    .sobre-mi{
-        max-width: 85%;
-        padding-top: 80px;
+@media(max-width: 600px){
+    #sobre-mi .container{
+        flex-direction: column;
     }
     .counter{
         top: 105%;
@@ -234,7 +227,7 @@ section h1{
         flex-direction: column;
         text-align: center;
     }
-    .sobre-mi p{
+    #sobre-mi .p-container{
         max-width: 100%;
         font-size: 14px;
     }
