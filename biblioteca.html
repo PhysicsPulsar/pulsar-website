@@ -14,7 +14,6 @@
 
     <script>
         function updatePDF(pdfUrl) {
-          // Get the embed element and update the src attribute
           document.getElementById("pdfViewer").src = pdfUrl;
         }
     </script>
@@ -83,20 +82,29 @@
                     Aquí puedes leerlos si quieres :) 
                 </p>
                 <ul>
-                    <li><button onclick="updatePDF('relatos/el_ajedrecista.pdf')">El ajedrecista</button> (2026) </li>
+                    <!--li><button onclick="updatePDF('relatos/el_ajedrecista.pdf')">El ajedrecista</button> (2026) </li>
                     <li><button onclick="updatePDF('relatos/vivo_muerto.pdf')">Vivo y muerto</button> (2026) </li>
                     <li><button onclick="updatePDF('relatos/non_somnium.pdf')">Non somnium</button> (2025) </li>
                     <li><button onclick="updatePDF('relatos/hace_unos_minutos.pdf')">Hace unos minutos</button> (2024) </li>
                     <li><button onclick="updatePDF('relatos/fision_del_nucleo.pdf')">La fisión del núcleo</button> (2023) </li>
                     <li><button onclick="updatePDF('relatos/campos_flegreos.pdf')">Campos flégreos</button> (2023) </li>
                     <li><button onclick="updatePDF('relatos/maquina_analitica.pdf')">La máquina analítica</button> (2022)</li>
-                    <li><button onclick="updatePDF('relatos/perseverancia_ingenio.pdf')">Perseverancia e Ingenio</button> (2021)</li>
+                    <li><button onclick="updatePDF('relatos/perseverancia_ingenio.pdf')">Perseverancia e Ingenio</button> (2021)</li-->
+                    
+                    <li><a href="relatos/el_ajedrecista.pdf" target="_blank">El ajedrecista</a> (2026)</li>
+                    <li><a href="relatos/vivo_muerto.pdf" target="_blank">Vivo y muerto</a> (2026)</li>
+                    <li><a href="relatos/non_somnium.pdf" target="_blank">Non somnium</a> (2025)</li>
+                    <li><a href="relatos/hace_unos_minutos.pdf" target="_blank">Hace unos minutos</a> (2024)</li>
+                    <li><a href="relatos/fision_del_nucleo.pdf" target="_blank">La fisión del núcleo</a> (2023)</li>
+                    <li><a href="relatos/campos_flegreos.pdf" target="_blank">Campos flégreos</a> (2023)</li>
+                    <li><a href="relatos/maquina_analitica.pdf" target="_blank">La máquina analítica</a> (2022)</li>
+                    <li><a href="relatos/perseverancia_ingenio.pdf" target="_blank">Perseverancia e Ingenio</a> (2021)</li>
                 </ul>
             </div>
 
-            <div class="pdf-container">
+            <!--div class="pdf-container">
                 <embed id="pdfViewer" src="relatos/fision_del_nucleo.pdf" type="application/pdf">
-            </div>
+            </div-->
         </section>
 
         <section class="lista" id="trabajos">
@@ -121,28 +129,29 @@
                     <p>
                         Y también en formato hilo en 
                         <a href="https://bsky.app/profile/jramort.bsky.social/post/3mg5iaalb7k2d" target="_blank">
-                            BlueSky
-                        </a>.
+                            BlueSky</a>.
                     </p>
                 </div>
             </div>
 
             <div class="trabajo">
-                <img src="images/tiempos.jpg">
+                <img src="images/TFM.png">
                 <div class="texto-trabajo">
                     <h3>
-                        La Enseñanza de la Astronomía y 
-                        la Astrofísica en Educación Secundaria (2025)
+                        Trabajo de Fin de Máster (2025)
                     </h3>
                     <h4>Autor: Javier Ramos Ortega <br> Director: Jorge Pozuelo Muñoz</h4>
                     <p>
-                        Mi Trabajo de Fin de Master incluyó una propuesta didáctica que se llevó a cabo durante
-                        el practicum en el IES Tiempos Modernos. Una de las actividades fue la 
-                        <a href="didactica.html#astro-barrio">salida astronómica</a>. <br>
-                        La memoria puede consultarse 
-                        <a href="recursos/TFM_Javier_Ramos.pdf" target="_blank">
-                            aquí
-                        </a>.
+                        En mi TFM analicé diferentes planes de estudio históricos y actuales, y diseñé y llevé a cabo 
+                        una propuesta didáctica en el IES Tiempos Modernos durante el prácticum.
+                    </p>
+                    <p>
+                        Una de las actividades fue la 
+                        <a href="didactica.html#astro-barrio">observación astronómica</a> en entorno urbano.
+                    </p>
+                    <p>
+                        La memoria completa puede consultarse 
+                        <a href="recursos/TFM_Javier_Ramos.pdf" target="_blank">aquí</a>.
                     </p>
                 </div>
             </div>
